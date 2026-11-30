@@ -1,0 +1,8 @@
+{
+  "name": "claude-code-skins",
+  "owner": { "name": "josevilchez-web" },
+  "plugins": [
+    { "name": "legend-blade", "source": "./plugins/legend-blade", "description": "A legendary blade in a mossy stone, with a forest-night theme" },
+    { "name": "rose-neon", "source": "./plugins/rose-neon", "description": "A neon rose, with a pink-magenta-violet theme" }
+  ]
+}

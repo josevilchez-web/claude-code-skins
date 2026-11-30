@@ -1,0 +1,19 @@
+{
+  "name": "legend-blade",
+  "version": "1.0.0",
+  "description": "A legendary blade resting in a mossy stone: a braille pixel-art welcome header and a matching forest-night terminal theme",
+  "userConfig": {
+    "style": {
+      "type": "string",
+      "title": "Blade style",
+      "description": "How the blade is drawn: line art, line art with a solid gold emblem, or filled",
+      "default": "outline-gold-emblem",
+      "options": [
+        "outline",
+        "outline-gold-emblem",
+        "filled"
+      ]
+    }
+  },
+  "license": "MIT"
+}
